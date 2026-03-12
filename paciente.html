@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Panel Paciente</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="barra">
+
+<h2 id="bienvenida"></h2>
+
+<button onclick="cerrarSesion()">Cerrar sesión</button>
+
+</div>
+
+<div class="panel">
+
+<h3>Agendar cita dental</h3>
+
+<label>Selecciona servicio</label>
+
+<select id="servicio">
+
+<option>Limpieza dental</option>
+<option>Blanqueamiento</option>
+<option>Ortodoncia</option>
+<option>Extracción dental</option>
+<option>Consulta general</option>
+
+</select>
+
+<label>Fecha</label>
+
+<input type="date" id="fecha">
+
+<label>Hora</label>
+
+<input type="time" id="hora">
+
+<button onclick="agendar()">Registrar cita</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
